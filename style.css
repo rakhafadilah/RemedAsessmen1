@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.auth-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(43, 54, 116, 0.6), rgba(43, 54, 116, 0.7)), url('Smart Flood.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.auth-box {
+    width: 100%;
+    max-width: 400px;
+    background: #ffffff;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.auth-box h2 {
+    color: #2b3674;
+    font-weight: 700;
+    margin-bottom: 5px;
+    font-size: 1.6rem;
+}
+
+.auth-box p.subtitle {
+    color: #8f9bba;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+.auth-box .form-control {
+    margin-bottom: 15px; /* Jarak antar input */
+}
+
+.auth-link {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #4318FF;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.auth-link:hover {
+    color: #3311db;
+    text-decoration: underline;
+}
+
+.error-msg {
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Background bersih ala Dashboard Profesional */
+body {
+    background-image: linear-gradient(rgba(244, 247, 254, 0.85), rgba(244, 247, 254, 0.95)), url('Smart Flood.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Navbar Atas */
+.top-navbar {
+    background: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.top-navbar h2 {
+    font-size: 1.3rem;
+    color: #4318FF; /* Warna aksen biru modern */
+    font-weight: 700;
+}
+
+.btn-logout {
+    background: #fee2e2;
+    color: #dc2626;
+    padding: 8px 18px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+/* Konten Utama */
+.main-content {
+    padding: 30px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.page-header {
+    margin-bottom: 25px;
+}
+
+.page-header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2b3674;
+}
+
+.page-header p {
+    color: #8f9bba;
+    font-size: 0.95rem;
+}
+
+/* Layout Grid: Kiri Form (kecil), Kanan Tabel (lebar) */
+.grid-layout {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* Kartu / Box */
+.card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2b3674;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f4f7fe;
+    padding-bottom: 12px;
+}
+
+/* Elemen Form */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #8f9bba;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.form-group small {
+    display: block;
+    margin-top: -4px;
+    margin-bottom: 6px;
+    color: #a3aed1;
+    font-size: 0.75rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    border: 1px solid #e0e5f2;
+    background: #f4f7fe;
+    color: #2b3674;
+    font-size: 0.9rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #4318FF;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(67, 24, 255, 0.1);
+}
+
+.btn-submit {
+    background: #4318FF;
+    color: #ffffff;
+    border: none;
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background: #3311db;
+    transform: translateY(-2px);
+}
+
+/* Desain Tabel */
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #f4f7fe;
+    color: #8f9bba;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    padding: 14px 15px;
+    text-align: left;
+    letter-spacing: 0.5px;
+}
+
+th:first-child { border-top-left-radius: 12px; border-bottom-left-radius: 12px; }
+th:last-child { border-top-right-radius: 12px; border-bottom-right-radius: 12px; }
+
+td {
+    padding: 16px 15px;
+    border-bottom: 1px solid #f4f7fe;
+    vertical-align: middle;
+    font-size: 0.9rem;
+    color: #2b3674;
+    font-weight: 500;
+}
+
+tr:hover td {
+    background-color: #fafbff;
+}
+
+/* Indikator Status (Pill Badges) */
+.status-aman, .status-siaga, .status-bahaya {
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.status-aman { background: #dcfce7; color: #16a34a; }
+.status-siaga { background: #fef08a; color: #b45309; }
+.status-bahaya { background: #fee2e2; color: #dc2626; }
+
+/* Tombol Aksi di Tabel */
+.action-link {
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    margin-right: 5px;
+    transition: 0.2s;
+}
+
+.btn-edit { background: #e0e7ff; color: #4318FF; }
+.btn-edit:hover { background: #4318FF; color: #fff; }
+
+.btn-delete { background: #fee2e2; color: #dc2626; }
+.btn-delete:hover { background: #dc2626; color: #fff; }
+
+.img-table {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.alert-success {
+    background: #dcfce7;
+    color: #16a34a;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    font-weight: 600;
+    border-left: 5px solid #16a34a;
+}
